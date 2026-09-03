@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey, I'm mmdhsn
 
-<!--
-**mmdhsn8/mmdhsn8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### If you can see it on a screen, mmdhsn can build it.
 
-Here are some ideas to get you started:
+Software Engineer focused on building real-world products across mobile, web, and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into reliable, maintainable software — from polished user interfaces to APIs, databases, automation systems, and the architecture behind them.
+
+### What I work with
+
+**Mobile**
+React Native · Expo · Android
+
+**Frontend**
+React · Next.js · TypeScript · JavaScript
+
+**Backend**
+Node.js · NestJS · REST APIs
+
+**Data**
+PostgreSQL · Prisma
+
+**Engineering**
+System Design · Software Architecture · Testing · Git · Automation
+
+### What I build
+
+- Mobile applications
+- Full-stack web applications
+- Backend services & APIs
+- Automation systems
+- AI-powered products
+- Developer tools
+
+---
+
+> I don't just write code. I build products.
